@@ -1,0 +1,4 @@
+size,images,SAM 3 (zero-shot),YOLO26n detector
+small,30,0.700,0.033
+medium,203,0.941,0.143
+large,62,0.984,0.694

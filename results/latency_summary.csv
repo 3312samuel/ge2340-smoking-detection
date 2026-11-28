@@ -1,0 +1,4 @@
+component,mean_ms,p95_of_clip_means_ms
+Stage 1 pose (per frame),23.3,33.5
+Stage 2 SAM 3 (per crop),1258.5,1327.5
+A2 detector (per frame),16.0,17.5

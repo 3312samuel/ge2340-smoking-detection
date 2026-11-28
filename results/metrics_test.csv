@@ -1,0 +1,4 @@
+approach,TP,FP,FN,TN,precision,recall,F1
+Pose only,10,32,0,5,0.238,1.000,0.385
+YOLO26n cigarette detector,6,5,4,32,0.545,0.600,0.571
+Pose + SAM 3 (ours),9,4,1,33,0.692,0.900,0.783

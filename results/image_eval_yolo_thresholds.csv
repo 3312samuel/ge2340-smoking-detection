@@ -1,0 +1,4 @@
+model,threshold,recall,FP_on_background,n_background,precision,recall_small,recall_medium,recall_large
+SAM 3 (zero-shot),0.300,0.925,42,105,0.867,0.700,0.941,0.984
+YOLO26n detector,0.250,0.790,34,105,0.873,0.433,0.798,0.935
+YOLO26n detector,0.550,0.247,4,105,0.948,0.033,0.143,0.694

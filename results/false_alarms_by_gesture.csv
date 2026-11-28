@@ -1,0 +1,7 @@
+gesture,clips,Pose only,YOLO26n cigarette detector,Pose + SAM 3 (ours)
+drinking,8,8,0,1
+eating,6,2,0,0
+pen_mouth,9,8,4,3
+phone,6,6,1,0
+rubbing_eye,4,4,0,0
+smoking_mime,4,4,0,0
